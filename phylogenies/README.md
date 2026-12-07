@@ -44,9 +44,19 @@ Tree filename suffixes:
 
 ### Used in main text
 
-#### Full FKS OrthoGroup — basal Saccharomycetes (Fig. 3A)
+#### Full FKS OrthoGroup — Saccharomycotina and basal fungal outgroups (Fig. 3A)
 
-Approximately 38 taxa; inferred with the PMSF model in IQ-TREE.
+Approximately 38 taxa; inferred with the PMSF model in IQ-TREE. Includes basal taxa from across fungal diversity:
+
+- **Basidiomycota** — Agaricomycotina: *Cryptococcus neoformans* (Cneo)
+- **Ascomycota — Taphrinomycotina**: *Pneumocystis jirovecii* (Pjir)
+- **Ascomycota — Saccharomycotina**:
+  - Lipomycetaceae: *Lipomyces starkeyi* (Lsta)
+  - Dipodascaceae: *Yarrowia lipolytica* (Ylip)
+  - Pichiaceae: *Candida krusei* (Ckru; *Pichia kudriavzevii*)
+  - Saccharomycetaceae: *Candida kefyr* (Ckef; *Kluyveromyces marxianus*), *Candida glabrata* (Cgla; *Nakaseomyces glabratus*), *Saccharomyces cerevisiae* (Scer)
+  - Metschnikowiaceae: *Candida* (*Clavispora*) *lusitaniae* (Clus), *C. auris* (Cau), *Candida haemulonii* (Chae; *Candidozyma haemuli*)
+  - Debaryomycetaceae: *Candida* (*Meyerozma*) *guillermondii* (Cgui), *Candida parapsilosis* (Cpar), *C. tropicalis* (Ctrop), *C. albicans* (Calb), *C. dubliniensis* (Cdub), *C. tropicalis* (Ctrop)
 
 | File | Description |
 |------|-------------|
