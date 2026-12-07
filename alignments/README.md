@@ -6,25 +6,25 @@
 
 ### Whole-genome SNP alignments — TreeTime inputs (Fig. 1B-D, Table 2, Supp. Table 3)
 
-Small population dataset (`MFGstep_onePerPt_mutOk_n669`): 1 isolate per patient, mutation-quality-filtered. Variable sites only. Used as input to FastTree and TreeTime ancestral reconstruction per clade.
+Small population dataset (`MFGstep_onePerPt_mutOk_n666`): 1 isolate per patient, mutation-quality-filtered. Variable sites only. Used as input to FastTree and TreeTime ancestral reconstruction per clade.
 
 | File | n | Description |
 |------|---|-------------|
-| `MFGstep_onePerPt_mutOk_n669.clade1.sub_for_phy.fasta` | 289 | Clade I SNP alignment |
-| `MFGstep_onePerPt_mutOk_n669.clade3.sub_for_phy.fasta` | 168 | Clade III SNP alignment |
-| `MFGstep_onePerPt_mutOk_n669.clade4.sub_for_phy.fasta` | 186 | Clade IV SNP alignment |
+| `MFGstep_onePerPt_mutOk_n666.clade1.sub_for_phy.fasta` | 289 | Clade I SNP alignment |
+| `MFGstep_onePerPt_mutOk_n666.clade3.sub_for_phy.fasta` | 168 | Clade III SNP alignment |
+| `MFGstep_onePerPt_mutOk_n666.clade4.sub_for_phy.fasta` | 186 | Clade IV SNP alignment |
 
 ### FKS1 amino acid alignments — RECUR inputs (Fig. 2C-D, Supp. Table 4)
 
-Large population dataset (`mfg_gwas_1perpt.mut_ok.Cauris_snpClusts_2025-09-22_All_pairedFq.FKS1_FKS2.clades_only.unique`). Per-clade FKS1 peptide alignments including outgroup, used as input to RECUR (`-st CODON12`). Per-clade ASR results were merged for Fig. 2C-D.
+Large population dataset (`mfg_gwas_1perpt.mut_ok.Cauris_snpClusts_2025-09-22_All_pairedFq.FKS1_FKS2.clades_only.unique`). Per-clade FKS1 peptide alignments including an outgroup isolate (IFRC2087, Clade V, for clades I–IV; B11220, Clade II, for clade V), used as input to RECUR (`-st CODON12`). Per-clade ASR results were merged for Fig. 2C-D.
 
 | File | n (incl. outgroup) | Description |
 |------|--------------------|-------------|
-| `mfg_gwas_1perpt.mut_ok....clade1_IFRC2087.FKS1.upper.fasta` | 1250 | Clade I FKS1 amino acid alignment + IFRC2087 outgroup |
-| `mfg_gwas_1perpt.mut_ok....clade2_IFRC2087.FKS1.upper.fasta` | 29 | Clade II FKS1 amino acid alignment + IFRC2087 outgroup |
-| `mfg_gwas_1perpt.mut_ok....clade3_IFRC2087.FKS1.upper.fasta` | 422 | Clade III FKS1 amino acid alignment + IFRC2087 outgroup |
-| `mfg_gwas_1perpt.mut_ok....clade4_IFRC2087.FKS1.upper.fasta` | 259 | Clade IV FKS1 amino acid alignment + IFRC2087 outgroup |
-| `mfg_gwas_1perpt.mut_ok....clade5_B11220.FKS1.upper.fasta` | 11 | Clade V FKS1 amino acid alignment + B11220 outgroup |
+| `mfg_gwas_1perpt.mut_ok....clade1_IFRC2087.FKS1.upper.fasta` | 1250 | Clade I FKS1 amino acid alignment + IFRC2087 outgroup (Clade V) |
+| `mfg_gwas_1perpt.mut_ok....clade2_IFRC2087.FKS1.upper.fasta` | 29 | Clade II FKS1 amino acid alignment + IFRC2087 outgroup (Clade V) |
+| `mfg_gwas_1perpt.mut_ok....clade3_IFRC2087.FKS1.upper.fasta` | 422 | Clade III FKS1 amino acid alignment + IFRC2087 outgroup (Clade V) |
+| `mfg_gwas_1perpt.mut_ok....clade4_IFRC2087.FKS1.upper.fasta` | 259 | Clade IV FKS1 amino acid alignment + IFRC2087 outgroup (Clade V) |
+| `mfg_gwas_1perpt.mut_ok....clade5_B11220.FKS1.upper.fasta` | 11 | Clade V FKS1 amino acid alignment + B11220 outgroup (Clade II) |
 
 ---
 
@@ -48,7 +48,7 @@ Includes basal taxa from across fungal diversity:
   - Pichiaceae: *Candida krusei* (Ckru; *Pichia kudriavzevii*)
   - Saccharomycetaceae: *Candida kefyr* (Ckef; *Kluyveromyces marxianus*), *Candida glabrata* (Cgla; *Nakaseomyces glabratus*), *Saccharomyces cerevisiae* (Scer)
   - Metschnikowiaceae: *Candida* (*Clavispora*) *lusitaniae* (Clus), *C. auris* (Cau), *Candida haemulonii* (Chae; *Candidozyma haemuli*)
-  - Debaryomycetaceae: *Candida* (*Meyerozma*) *guillermondii* (Cgui), *Candida parapsilosis* (Cpar), *C. tropicalis* (Ctrop), *C. albicans* (Calb), *C. dubliniensis* (Cdub), *C. tropicalis* (Ctrop)
+  - Debaryomycetaceae: *Candida* (*Meyerozma*) *guillermondii* (Cgui), *Candida parapsilosis* (Cpar), *C. tropicalis* (Ctrop), *C. albicans* (Calb), *C. dubliniensis* (Cdub)
 
 | File | Description |
 |------|-------------|

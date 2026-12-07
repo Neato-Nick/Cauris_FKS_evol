@@ -6,25 +6,25 @@
 
 ### Whole-genome SNP phylogenies — TreeTime inputs (Fig. 1B-D, Table 2, Supp. Table 3)
 
-Small population dataset (`MFGstep_onePerPt_mutOk_n669`). Unrooted FastTree trees (`-nt -gtr`) from whole-genome SNP alignments (variable sites only, 1 isolate per patient, hypermutator-FKS filtered). Branch support values are FastTree local SH-like values (0–1 scale). Passed as `--tree` to `treetime ancestral --aa` for FKS1 ancestral state reconstruction.
+Small population dataset (`MFGstep_onePerPt_mutOk_n666`). Unrooted FastTree trees (`-nt -gtr`) from whole-genome SNP alignments (variable sites only, 1 isolate per patient, hypermutator-FKS filtered). Branch support values are FastTree local SH-like values (0–1 scale). Passed as `--tree` to `treetime ancestral --aa` for FKS1 ancestral state reconstruction.
 
 | File | n | Description |
 |------|---|-------------|
-| `MFGstep_onePerPt_mutOk_n669.clade1.sub_for_phy.nwk` | 289 | Clade I unrooted FastTree phylogeny |
-| `MFGstep_onePerPt_mutOk_n669.clade3.sub_for_phy.nwk` | 168 | Clade III unrooted FastTree phylogeny |
-| `MFGstep_onePerPt_mutOk_n669.clade4.sub_for_phy.nwk` | 186 | Clade IV unrooted FastTree phylogeny |
+| `MFGstep_onePerPt_mutOk_n666.clade1.sub_for_phy.nwk` | 289 | Clade I unrooted FastTree phylogeny |
+| `MFGstep_onePerPt_mutOk_n666.clade3.sub_for_phy.nwk` | 168 | Clade III unrooted FastTree phylogeny |
+| `MFGstep_onePerPt_mutOk_n666.clade4.sub_for_phy.nwk` | 186 | Clade IV unrooted FastTree phylogeny |
 
 ### Bifurcating trees — RECUR inputs (Fig. 2C-D, Supp. Table 4)
 
-Large population dataset (`mfg_gwas_1perpt.mut_ok.Cauris_snpClusts_2025-09-22_All_pairedFq.FKS1_FKS2.clades_only.unique`). Outgroup-rooted bifurcating FastTree trees (polytomies resolved with ETE3 `resolve_polytomies`). Used as input to RECUR (`-st CODON12`). Per-clade ASR results were merged for Fig. 2C-D.
+Large population dataset (`mfg_gwas_1perpt.mut_ok.Cauris_snpClusts_2025-09-22_All_pairedFq.FKS1_FKS2.clades_only.unique`). Outgroup-rooted bifurcating FastTree trees (polytomies resolved with ETE3 `resolve_polytomies`). Outgroup isolate is IFRC2087 (Clade V) for clades I–IV and B11220 (Clade II) for clade V. Used as input to RECUR (`-st CODON12`). Per-clade ASR results were merged for Fig. 2C-D.
 
 | File | n (incl. outgroup) | Description |
 |------|--------------------|-------------|
-| `mfg_gwas_1perpt.mut_ok....clade1_IFRC2087.sub_for_phy.bifurcating.nwk` | 1250 | Clade I bifurcating tree + IFRC2087 outgroup |
-| `mfg_gwas_1perpt.mut_ok....clade2_IFRC2087.sub_for_phy.bifurcating.nwk` | 29 | Clade II bifurcating tree + IFRC2087 outgroup |
-| `mfg_gwas_1perpt.mut_ok....clade3_IFRC2087.sub_for_phy.bifurcating.nwk` | 422 | Clade III bifurcating tree + IFRC2087 outgroup |
-| `mfg_gwas_1perpt.mut_ok....clade4_IFRC2087.sub_for_phy.bifurcating.nwk` | 259 | Clade IV bifurcating tree + IFRC2087 outgroup |
-| `mfg_gwas_1perpt.mut_ok....clade5_B11220.sub_for_phy.bifurcating.nwk` | 11 | Clade V bifurcating tree + B11220 outgroup |
+| `mfg_gwas_1perpt.mut_ok....clade1_IFRC2087.sub_for_phy.bifurcating.nwk` | 1250 | Clade I bifurcating tree + IFRC2087 outgroup (Clade V) |
+| `mfg_gwas_1perpt.mut_ok....clade2_IFRC2087.sub_for_phy.bifurcating.nwk` | 29 | Clade II bifurcating tree + IFRC2087 outgroup (Clade V) |
+| `mfg_gwas_1perpt.mut_ok....clade3_IFRC2087.sub_for_phy.bifurcating.nwk` | 422 | Clade III bifurcating tree + IFRC2087 outgroup (Clade V) |
+| `mfg_gwas_1perpt.mut_ok....clade4_IFRC2087.sub_for_phy.bifurcating.nwk` | 259 | Clade IV bifurcating tree + IFRC2087 outgroup (Clade V) |
+| `mfg_gwas_1perpt.mut_ok....clade5_B11220.sub_for_phy.bifurcating.nwk` | 11 | Clade V bifurcating tree + B11220 outgroup (Clade II) |
 
 ---
 
@@ -56,7 +56,7 @@ Approximately 38 taxa; inferred with the PMSF model in IQ-TREE. Includes basal t
   - Pichiaceae: *Candida krusei* (Ckru; *Pichia kudriavzevii*)
   - Saccharomycetaceae: *Candida kefyr* (Ckef; *Kluyveromyces marxianus*), *Candida glabrata* (Cgla; *Nakaseomyces glabratus*), *Saccharomyces cerevisiae* (Scer)
   - Metschnikowiaceae: *Candida* (*Clavispora*) *lusitaniae* (Clus), *C. auris* (Cau), *Candida haemulonii* (Chae; *Candidozyma haemuli*)
-  - Debaryomycetaceae: *Candida* (*Meyerozma*) *guillermondii* (Cgui), *Candida parapsilosis* (Cpar), *C. tropicalis* (Ctrop), *C. albicans* (Calb), *C. dubliniensis* (Cdub), *C. tropicalis* (Ctrop)
+  - Debaryomycetaceae: *Candida* (*Meyerozma*) *guillermondii* (Cgui), *Candida parapsilosis* (Cpar), *C. tropicalis* (Ctrop), *C. albicans* (Calb), *C. dubliniensis* (Cdub)
 
 | File | Description |
 |------|-------------|
