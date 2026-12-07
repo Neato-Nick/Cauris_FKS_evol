@@ -36,11 +36,23 @@ Alignments use MAFFT (`mafft_auto`) trimmed with ClipKit (`mafft_auto.clipkit`).
 
 ### Used in main text
 
-#### Full FKS OrthoGroup — basal Saccharomycetes (Fig. 3A)
+#### Full FKS OrthoGroup — Saccharomycotina and basal fungal outgroups (Fig. 3A)
+
+Includes basal taxa from across fungal diversity:
+
+- **Basidiomycota** — Agaricomycotina: *Cryptococcus neoformans* (Cneo)
+- **Ascomycota — Taphrinomycotina**: *Pneumocystis jirovecii* (Pjir)
+- **Ascomycota — Saccharomycotina**:
+  - Lipomycetaceae: *Lipomyces starkeyi* (Lsta)
+  - Dipodascaceae: *Yarrowia lipolytica* (Ylip)
+  - Pichiaceae: *Candida krusei* (Ckru; *Pichia kudriavzevii*)
+  - Saccharomycetaceae: *Candida kefyr* (Ckef; *Kluyveromyces marxianus*), *Candida glabrata* (Cgla; *Nakaseomyces glabratus*), *Saccharomyces cerevisiae* (Scer)
+  - Metschnikowiaceae: *Candida* (*Clavispora*) *lusitaniae* (Clus), *C. auris* (Cau), *Candida haemulonii* (Chae; *Candidozyma haemuli*)
+  - Debaryomycetaceae: *Candida* (*Meyerozma*) *guillermondii* (Cgui), *Candida parapsilosis* (Cpar), *C. tropicalis* (Ctrop), *C. albicans* (Calb), *C. dubliniensis* (Cdub), *C. tropicalis* (Ctrop)
 
 | File | Description |
 |------|-------------|
-| `OG0000063.basal_sacchos.gt48.full.noOG.mafft_auto.clipkit.fasta` | Trimmed protein alignment of OrthoGroup 0000063 across basal Saccharomycetes (>48% occupancy, all taxa, no outgroup sequences); used to infer the full FKS phylogeny displayed in Fig. 3A |
+| `OG0000063.basal_sacchos.gt48.full.noOG.mafft_auto.clipkit.fasta` | Trimmed protein alignment of OrthoGroup 0000063 (>48% occupancy, all taxa, no outgroup sequences); used to infer the full FKS phylogeny displayed in Fig. 3A |
 
 #### FKS1 — CTG clade site and branch tests (Supp. Tables 7 & 8; Fig. 3B)
 
