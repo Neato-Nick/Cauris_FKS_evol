@@ -6,31 +6,31 @@
 
 ### Whole-genome SNP alignments — TreeTime inputs (Fig. 1B-D, Table 2, Supp. Table 3)
 
-Small population dataset (`MFGstep_onePerPt_mutOk_n666`): 1 isolate per patient, mutation-quality-filtered. Variable sites only. Used as input to FastTree and TreeTime ancestral reconstruction per clade.
+Small population dataset: 1 isolate per patient, mutation-quality-filtered. Variable sites only. Used as input to FastTree and TreeTime ancestral reconstruction per clade.
 
 | File | n | Description |
 |------|---|-------------|
-| `MFGstep_onePerPt_mutOk_n666.clade1.sub_for_phy.fasta` | 289 | Clade I SNP alignment |
-| `MFGstep_onePerPt_mutOk_n666.clade3.sub_for_phy.fasta` | 168 | Clade III SNP alignment |
-| `MFGstep_onePerPt_mutOk_n666.clade4.sub_for_phy.fasta` | 186 | Clade IV SNP alignment |
+| `Cauris_clade1_SNP_aln.fasta` | 289 | Clade I SNP alignment |
+| `Cauris_clade3_SNP_aln.fasta` | 168 | Clade III SNP alignment |
+| `Cauris_clade4_SNP_aln.fasta` | 186 | Clade IV SNP alignment |
 
 ### FKS1 amino acid alignments — RECUR inputs (Fig. 2C-D, Supp. Table 4)
 
-Large population dataset (`mfg_gwas_1perpt.mut_ok.Cauris_snpClusts_2025-09-22_All_pairedFq.FKS1_FKS2.clades_only.unique`). Per-clade FKS1 peptide alignments including an outgroup isolate (IFRC2087, Clade V, for clades I–IV; B11220, Clade II, for clade V), used as input to RECUR (`-st CODON12`). Per-clade ASR results were merged for Fig. 2C-D.
+Large population dataset. Per-clade FKS1 peptide alignments including an outgroup isolate (IFRC2087, Clade V, for clades I–IV; B11220, Clade II, for clade V), used as input to RECUR (`-st CODON12`). Per-clade ASR results were merged for Fig. 2C-D.
 
 | File | n (incl. outgroup) | Description |
 |------|--------------------|-------------|
-| `mfg_gwas_1perpt.mut_ok....clade1_IFRC2087.FKS1.upper.fasta` | 1250 | Clade I FKS1 amino acid alignment + IFRC2087 outgroup (Clade V) |
-| `mfg_gwas_1perpt.mut_ok....clade2_IFRC2087.FKS1.upper.fasta` | 29 | Clade II FKS1 amino acid alignment + IFRC2087 outgroup (Clade V) |
-| `mfg_gwas_1perpt.mut_ok....clade3_IFRC2087.FKS1.upper.fasta` | 422 | Clade III FKS1 amino acid alignment + IFRC2087 outgroup (Clade V) |
-| `mfg_gwas_1perpt.mut_ok....clade4_IFRC2087.FKS1.upper.fasta` | 259 | Clade IV FKS1 amino acid alignment + IFRC2087 outgroup (Clade V) |
-| `mfg_gwas_1perpt.mut_ok....clade5_B11220.FKS1.upper.fasta` | 11 | Clade V FKS1 amino acid alignment + B11220 outgroup (Clade II) |
+| `Cauris_clade1_FKS1_aa_aln.fasta` | 1250 | Clade I FKS1 amino acid alignment + IFRC2087 outgroup (Clade V) |
+| `Cauris_clade2_FKS1_aa_aln.fasta` | 29 | Clade II FKS1 amino acid alignment + IFRC2087 outgroup (Clade V) |
+| `Cauris_clade3_FKS1_aa_aln.fasta` | 422 | Clade III FKS1 amino acid alignment + IFRC2087 outgroup (Clade V) |
+| `Cauris_clade4_FKS1_aa_aln.fasta` | 259 | Clade IV FKS1 amino acid alignment + IFRC2087 outgroup (Clade V) |
+| `Cauris_clade5_FKS1_aa_aln.fasta` | 11 | Clade V FKS1 amino acid alignment + B11220 outgroup (Clade II) |
 
 ---
 
 ## Interspecific FKS/GSL2 — CodeML selection analyses
 
-Alignments use MAFFT (`mafft_auto`) trimmed with ClipKit (`mafft_auto.clipkit`). Codon alignments are generated with PAL2NAL then trimmed to match the clipkit protein alignment (`CDS_pal2nal.trimmed`). PHYLIP format (`.phy`) is the CodeML seqfile; FASTA (`.fasta`) is provided for other tools.
+Alignments use MAFFT trimmed with ClipKit. Codon alignments are generated with PAL2NAL then trimmed to match the protein alignment. PHYLIP format (`.phy`) is the CodeML seqfile.
 
 **Clade nomenclature:** The CTG clade (*sensu lato*) includes *C. auris*, *C. haemulonii*, *C. lusitaniae*, *C. guilliermondii*, *C. albicans*, *C. dubliniensis*, *C. tropicalis*, and *C. famata* (*Debaryomyces hansenii*). The MDR clade (*sensu stricto*) refers to the subset *C. auris* + *C. haemulonii* + *C. lusitaniae*. *C. krusei* (*Pichia kudriavzevii*) is an outgroup to the CTG clade, used for rooting.
 
@@ -52,7 +52,7 @@ Includes basal taxa from across fungal diversity:
 
 | File | Description |
 |------|-------------|
-| `OG0000063.basal_sacchos.gt48.full.noOG.mafft_auto.clipkit.fasta` | Trimmed protein alignment of OrthoGroup 0000063 (>48% occupancy, all taxa, no outgroup sequences); used to infer the full FKS phylogeny displayed in Fig. 3A |
+| `FKS_Saccharomycotina_protein_aln.fasta` | Trimmed protein alignment (>48% occupancy, all taxa, no outgroup sequences); used to infer the full FKS phylogeny displayed in Fig. 3A |
 
 #### FKS1 — CTG clade site and branch tests (Supp. Tables 7 & 8; Fig. 3B)
 
@@ -60,10 +60,9 @@ Tree inferred from the CTG clade + *C. krusei* alignment; *C. krusei* / *Pichia 
 
 | File | Description |
 |------|-------------|
-| `FKS1.interspecific_OF3.CTGclade_Ckru.renamed.mafft_auto.clipkit.fasta` | Trimmed protein alignment (CTG clade + *C. krusei*); used to infer the CodeML treefile |
-| `FKS1.interspecific_OF3.CTGclade.renamed.mafft_auto.clipkit.fasta` | Trimmed protein alignment (CTG clade only); basis for CDS trimming |
-| `FKS1.interspecific_OF3.CTGclade.renamed.CDS_pal2nal.trimmed.phy` | Trimmed codon alignment (PHYLIP); CodeML seqfile |
-| `FKS1.interspecific_OF3.CTGclade.renamed.CDS_pal2nal.trimmed.fasta` | Trimmed codon alignment (FASTA) |
+| `FKS1_CTGclade_Ckru_protein_aln.fasta` | Trimmed protein alignment (CTG clade + *C. krusei*); used to infer the CodeML treefile |
+| `FKS1_CTGclade_protein_aln.fasta` | Trimmed protein alignment (CTG clade only); basis for CDS trimming |
+| `FKS1_CTGclade_codon_aln.phy` | Trimmed codon alignment (PHYLIP); CodeML seqfile |
 
 ### Used in supplementary analyses
 
@@ -73,9 +72,8 @@ Subset of species with 2 FKS paralog pairs; *C. auris* branches are foreground. 
 
 | File | Description |
 |------|-------------|
-| `FKS1.interspecific_OF3.2pairs.renamed.mafft_auto.clipkit.fasta` | Trimmed protein alignment; used to infer the 2pairs phylogeny for CodeML |
-| `FKS1.interspecific_OF3.2pairs.renamed.CDS_pal2nal.trimmed.phy` | Trimmed codon alignment (PHYLIP); CodeML seqfile |
-| `FKS1.interspecific_OF3.2pairs.renamed.CDS_pal2nal.trimmed.fasta` | Trimmed codon alignment (FASTA) |
+| `FKS1_core_Saccharomycetales_protein_aln.fasta` | Trimmed protein alignment; used to infer the core Saccharomycetales phylogeny for CodeML |
+| `FKS1_core_Saccharomycetales_codon_aln.phy` | Trimmed codon alignment (PHYLIP); CodeML seqfile |
 
 #### FKS1 — CTG clade excluding *C. guilliermondii* and *C. lusitaniae* (noCgui_noClus) branch tests (Supp. Table 7)
 
@@ -83,9 +81,8 @@ Sensitivity analysis dropping Cgui and Clus. Supp. Table 7 reports branch test r
 
 | File | Description |
 |------|-------------|
-| `FKS1.interspecific_OF3.CTGclade_noCgui_noClus.renamed.mafft_auto.clipkit.fasta` | Trimmed protein alignment; used for tree inference and CDS trimming |
-| `FKS1.interspecific_OF3.CTGclade_noCgui_noClus.renamed.CDS_pal2nal.trimmed.phy` | Trimmed codon alignment (PHYLIP); CodeML seqfile |
-| `FKS1.interspecific_OF3.CTGclade_noCgui_noClus.renamed.CDS_pal2nal.trimmed.fasta` | Trimmed codon alignment (FASTA) |
+| `FKS1_CTGclade_noCgui_noClus_protein_aln.fasta` | Trimmed protein alignment; used for tree inference and CDS trimming |
+| `FKS1_CTGclade_noCgui_noClus_codon_aln.phy` | Trimmed codon alignment (PHYLIP); CodeML seqfile |
 
 #### FKS2 (GSL2 ortholog) — CTG clade excluding *C. guilliermondii* and *C. lusitaniae* (noCgui_noClus) branch tests (Supp. Table 7)
 
@@ -93,9 +90,8 @@ FKS2 branch test results for the noCgui_noClus subset are reported alongside FKS
 
 | File | Description |
 |------|-------------|
-| `GSL2.interspecific_OF3.CTGclade_noCgui_noClus.renamed.mafft_auto.clipkit.fasta` | Trimmed protein alignment (noCgui_noClus); used for tree inference and CDS trimming |
-| `GSL2.interspecific_OF3.CTGclade_noCgui_noClus.renamed.CDS_pal2nal.trimmed.phy` | Trimmed codon alignment (PHYLIP); CodeML seqfile |
-| `GSL2.interspecific_OF3.CTGclade_noCgui_noClus.renamed.CDS_pal2nal.trimmed.fasta` | Trimmed codon alignment (FASTA) |
+| `FKS2_CTGclade_noCgui_noClus_protein_aln.fasta` | Trimmed protein alignment (noCgui_noClus); used for tree inference and CDS trimming |
+| `FKS2_CTGclade_noCgui_noClus_codon_aln.phy` | Trimmed codon alignment (PHYLIP); CodeML seqfile |
 
 ### Results not shown in manuscript
 
@@ -105,7 +101,6 @@ FKS2 branch test results for the noCgui_noClus subset are reported alongside FKS
 
 | File | Description |
 |------|-------------|
-| `GSL2.interspecific_OF3.renamed.mafft_auto.clipkit.fasta` | Trimmed protein alignment (all species); used to infer the FKS2 phylogeny for CodeML |
-| `GSL2.interspecific_OF3.CTGclade.renamed.mafft_auto.clipkit.fasta` | Trimmed protein alignment (CTG clade only); basis for CDS trimming |
-| `GSL2.interspecific_OF3.CTGclade.renamed.CDS_pal2nal.trimmed.phy` | Trimmed codon alignment (PHYLIP); CodeML seqfile — CTG clade site tests |
-| `GSL2.interspecific_OF3.CTGclade.renamed.CDS_pal2nal.trimmed.fasta` | Trimmed codon alignment (FASTA) |
+| `FKS2_Saccharomycotina_protein_aln.fasta` | Trimmed protein alignment (all species); used to infer the FKS2 phylogeny for CodeML |
+| `FKS2_CTGclade_protein_aln.fasta` | Trimmed protein alignment (CTG clade only); basis for CDS trimming |
+| `FKS2_CTGclade_codon_aln.phy` | Trimmed codon alignment (PHYLIP); CodeML seqfile — CTG clade site tests |
