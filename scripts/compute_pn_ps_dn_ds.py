@@ -5,6 +5,7 @@ compute_pn_ps_v2.py
 Compute per-site polymorphism (Pn, Ps, Pn_indel, Pn_indel_fs) and optionally
 per-site fixed-difference (Dn, Ds, Dn_indel, Dn_indel_fs) counts from a
 SnpEff-annotated VCF and a sample-to-clade population map.
+Here, D is defined as substitutions fixed among clades while P are polymorphisms within clades.
 
 Counting modes (--counting-mode):
 
