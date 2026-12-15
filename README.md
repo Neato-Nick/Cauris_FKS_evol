@@ -1,6 +1,6 @@
 # Parallel evolution under constraint shapes echinocandin resistance in *Candida auris*
 
-Nicholas C. Cauldron, Erika N. Dort, Garrett M. Weeks, P. David Rogers, Christina A. Cuomo
+Nicholas C. Cauldron, Erika N. Dort, Garrett M. Weeks, Aina M. Zurita, P. David Rogers, Christina A. Cuomo
 
 Data and code repository for population genomic analysis of *FKS* genes in *C. auris*.
 
@@ -13,5 +13,5 @@ Data and code repository for population genomic analysis of *FKS* genes in *C. a
 
 ## Licensing
 
-* **Code** (`scripts/`, `codeml_ctrls/`): [MIT License](LICENSE-CODE)
+* **Code** (`scripts/`, `docs/`, `codeml_ctrls/`): [MIT License](LICENSE-CODE)
 * **Data** (`alignments/`, `phylogenies/`, `*.tsv`): [CC BY 4.0](LICENSE-DATA)
