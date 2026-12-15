@@ -4,6 +4,9 @@ Nicholas C. Cauldron, Erika N. Dort, Garrett M. Weeks, Aina M. Zurita, P. David 
 
 Data and code repository for population genomic analysis of *FKS* genes in *C. auris*.
 
+Release of code associated with publication citable from this repository as:
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25245204.svg)](https://doi.org/10.5281/zenodo.25245204)
+
 * `scripts/`: Python and R scripts used to calculate selection statistics 
 * `docs/`: Further documentation on usage of generalizable scripts.
 * `alignments/` and `phylogenies/`: All nucleotide and protein alignments, and associated phylogenies, shown directly or used in presented analyses of the publication. Enter these folders to see READMEs explaining the purpose of each included file.
